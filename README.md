@@ -58,5 +58,7 @@ I’m generally a lazy person, but when something interests me, I’m happy to g
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
 <p align="center">
-  <img src="assets/footer.svg" width="100%" alt="OK, fine. Bye Bye!" />
+  <a href="https://ye-a.pp.ua">
+    <img src="assets/footer.svg" width="100%" alt="OK, fine. Bye Bye!" />
+  </a>
 </p>

@@ -47,7 +47,7 @@ With **3+ years of experience on GitHub**, and I’m ready to help you or to cre
 
 - Website: [https://ye-a.pp.ua](https://ye-a.pp.ua)  
 - GitHub: [Mavox-ID](https://github.com/Mavox-ID) - You are here
-- Email: unercloaddatapacked@gmail.com
+- Email: admin@ye-a.pp.ua
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
